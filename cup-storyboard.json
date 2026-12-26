@@ -1,0 +1,31 @@
+{
+  "product": "奶白色随行杯",
+  "channel": "商品详情页",
+  "style": "浅木纹盖圈，柔和侧光，暖白背景",
+  "verified_facts": [
+    "杯盖可拆卸"
+  ],
+  "research_hypotheses": [
+    "难清洗",
+    "杯盖难拧",
+    "杯身太宽",
+    "携带不便",
+    "颜色偏差"
+  ],
+  "shots": [
+    {
+      "kind": "主图",
+      "ratio": "1:1",
+      "background": "#FFFFFF"
+    },
+    {
+      "kind": "详情图",
+      "ratio": "4:5",
+      "claim": "杯盖可拆卸"
+    },
+    {
+      "kind": "场景图",
+      "ratio": "4:5"
+    }
+  ]
+}
