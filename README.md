@@ -1,6 +1,6 @@
 # commerce-visual-studio · 电商商品视觉设计
 
-维护者：[kris](https://github.com/KrisWuli006) · [技能说明](SKILL.md) · [上游与改动](SOURCES.md) · [配套技能：亚马逊选品与竞品洞察](https://github.com/KrisWuli006/amazon-market-insights)
+维护者：[kris](https://github.com/KrisWuli006) · [技能说明](SKILL.md) · [配套技能：亚马逊选品与竞品洞察](https://github.com/KrisWuli006/amazon-market-insights)
 
 **从商品资料和渠道要求出发，为主图、场景图、详情页和社媒图写分镜与提示词。**
 
@@ -145,4 +145,4 @@ python3 -B test_handoff.py
 
 ## 许可
 
-本项目采用 [MIT License](LICENSE)。参考 [liangdabiao/ecom-details-image](https://github.com/liangdabiao/ecom-details-image) 的工作流，具体版本与实现差异见 [SOURCES.md](SOURCES.md)。
+本项目采用 [MIT License](LICENSE)。
