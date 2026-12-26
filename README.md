@@ -1,12 +1,14 @@
-# commerce-visual-studio · 电商商品视觉设计
+# Ecommerce Product Image Skill · 电商主图与详情页
 
-维护者：[kris](https://github.com/KrisWuli006) · [技能说明](SKILL.md) · [配套技能：亚马逊选品与竞品洞察](https://github.com/KrisWuli006/amazon-market-insights)
+维护者：[kris](https://github.com/KrisWuli006) · [技能说明](SKILL.md) · [配套技能：亚马逊选品与竞品分析](https://github.com/KrisWuli006/amazon-product-research-skill)
 
-**从商品资料和渠道要求出发，为主图、场景图、详情页和社媒图写分镜与提示词。**
+**用一份商品资料规划整套图。** 给 Codex 商品参考图、销售渠道和已核实的卖点，得到主图、场景图、详情页分镜与逐张 AI 生图提示词。离线脚本输出简报；实际出图需要可用的图像工具。
+
+Ecommerce product image planning for Amazon listings and product detail pages: shot lists, AI image prompts and nine sample images.
 
 **先跑一个例子：** [查看输入](references/example.json) · [查看脚本](scripts/storyboard.py) · [运行测试](#测试)。在仓库根目录运行，离线可用，无需 API Key。
 
-[![License](https://img.shields.io/github/license/KrisWuli006/commerce-visual-studio?logo=github)](LICENSE)
+[![License](https://img.shields.io/github/license/KrisWuli006/ecommerce-product-image-skill?logo=github)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](scripts/storyboard.py)
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-4359E6)](SKILL.md)
 
@@ -52,9 +54,9 @@
 
 ### 用评论决定拍什么
 
-[研究样例](https://github.com/KrisWuli006/amazon-market-insights/blob/main/report.md) 中，20 条虚构评论里有 8 条提到难清洗。样例已确认「杯盖可拆卸」，因此选择 04、05、07、08 展示拆开后的结构。把「难清洗」直接填进 `claim` 会报错。
+[研究样例](https://github.com/KrisWuli006/amazon-product-research-skill/blob/main/report.md) 中，20 条虚构评论里有 8 条提到难清洗。样例已确认「杯盖可拆卸」，因此选择 04、05、07、08 展示拆开后的结构。把「难清洗」直接填进 `claim` 会报错。
 
-[分镜输入](cup-storyboard.json) · [脚本输出](cup-brief.json) · [研究摘要](https://github.com/KrisWuli006/amazon-market-insights/blob/main/summary.json)
+[分镜输入](cup-storyboard.json) · [脚本输出](cup-brief.json) · [研究摘要](https://github.com/KrisWuli006/amazon-product-research-skill/blob/main/summary.json)
 
 ```sh
 python3 scripts/storyboard.py cup-storyboard.json
@@ -111,11 +113,17 @@ python3 scripts/storyboard.py references/example.json
 
 ## 两个技能怎么配合
 
-先用研究技能整理评论，再核实哪些属性属于自己的商品。只有已核实的属性才可作为详情图卖点。 [查看亚马逊选品与竞品洞察](https://github.com/KrisWuli006/amazon-market-insights)
+先用研究技能整理评论，再核实哪些属性属于自己的商品。只有已核实的属性才可作为详情图卖点。 [查看亚马逊选品与竞品分析](https://github.com/KrisWuli006/amazon-product-research-skill)
 
 ## 安装
 
-把本目录复制到宿主的技能目录（例如 `~/.codex/skills/commerce-visual-studio`）并在项目索引中登记。目录自带 SKILL.md、references/ 与 scripts/，无需安装服务或联网。
+在 Codex 中使用，可将整个仓库克隆到同名技能目录。已安装旧版的用户请先备份旧目录，并将项目中固定的技能名更新为 `ecommerce-product-image-skill`，避免同时启用两个版本。
+
+```sh
+git clone https://github.com/KrisWuli006/ecommerce-product-image-skill.git "$HOME/.codex/skills/ecommerce-product-image-skill"
+```
+
+离线示例使用 Python 3.9+，无需 API Key。保持 `SKILL.md`、`references/` 与 `scripts/` 的相对位置不变。
 
 ## 设计规则与样例
 
